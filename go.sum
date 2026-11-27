@@ -10,5 +10,5 @@ github.com/pootwaddle/ljemail v0.0.32 h1:sMjPaCp3LavNvAC78puEMmfc0Dzsy6ZrF+13x7+
 github.com/pootwaddle/ljemail v0.0.32/go.mod h1:3u91pv+1d2DMc1DhZmyVwDvIkZJ5Uaapvd3BkpkVwR0=
 github.com/pootwaddle/shift v0.0.16 h1:BZLzu66NdTVGjO73EbMs+4F4aG3oopR8oYgkZNraTQ0=
 github.com/pootwaddle/shift v0.0.16/go.mod h1:nMi2p5dYvyuL18hESyWmYHOP9gB2AT3QoLy8V7l/vWE=
-github.com/pootwaddle/slogger v0.0.33 h1:2WPklr2XZ9dpG2PBVz3TcTcIcnclbltlYpWP1JLOisY=
-github.com/pootwaddle/slogger v0.0.33/go.mod h1:WnrtaasRO4drS4Z4jgI9Bg8KHOtq1iTpUjy9ySv9Kyg=
+github.com/pootwaddle/slogger v0.0.34 h1:f2Uwm4K+osNSOYlA+mCg7PFCKllzdeVnEfX+Z0LjnSA=
+github.com/pootwaddle/slogger v0.0.34/go.mod h1:WnrtaasRO4drS4Z4jgI9Bg8KHOtq1iTpUjy9ySv9Kyg=

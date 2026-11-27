@@ -7,7 +7,7 @@ require (
 	github.com/pootwaddle/dayplus v0.0.17
 	github.com/pootwaddle/ljemail v0.0.32
 	github.com/pootwaddle/shift v0.0.16
-	github.com/pootwaddle/slogger v0.0.33
+	github.com/pootwaddle/slogger v0.0.34
 )
 
 require (
